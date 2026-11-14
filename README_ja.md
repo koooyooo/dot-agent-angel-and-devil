@@ -180,12 +180,10 @@ prebuilt 声の一覧: [`Voices.md`](skills/angel-and-devil-note/references/Voic
 
 ## ライセンス
 
-[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) — 詳細は [`LICENSE`](LICENSE)。
+[PolyForm Shield 1.0.0](LICENSE) — Copyright 2026 koooyooo.
 
-OSI のオープンソースではなく、**ソース公開・非商用（source-available / non-commercial）** です。
+個人利用・業務利用・社内利用を含め、**あらゆる目的で利用・改変・共有が可能**です。ただし、本スキルまたは作者が本スキルを用いて提供する製品と **競合する製品・サービスを提供すること**（例：本スキルのコピーを販売することや、有料のホスティングサービスとして提供すること）は禁止されています。正確な条項は [LICENSE](LICENSE) を参照してください。
 
-**運用上の意図（`LICENSE` 末尾の非拘束的ノートも参照）:**
+ソース公開ですが、OSI のオープンソースではありません。`skills/angel-and-devil-note/references/` のペルソナ定義を使っている [Angel & Devil Obsidian プラグイン](https://github.com/koooyooo/angel-and-devil-obsidian) も同じライセンスです。
 
-- **許可:** 業務上でも、自分の作業の付随として個人的に使う場合（例: 雇用先で自分のメモをレビューする）
-- **不可:** 本プロジェクト（または実質的に同様の派生物）が、主要な製品・有料機能・商用サービスになる場合、あるいは収益の中核になる場合
-- **判断に迷う場合:** 著作権者へ書面の許諾、または別途の商用ライセンスを依頼してください。
+この変更より前に公開したバージョンは PolyForm Noncommercial 1.0.0 でした。すでに受け取ったものは、そのライセンスのままです。
