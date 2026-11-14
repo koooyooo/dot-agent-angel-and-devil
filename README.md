@@ -180,12 +180,10 @@ Full specs: [`Angel.md`](skills/angel-and-devil-note/references/Angel.md) · [`D
 
 ## License
 
-[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) — see [`LICENSE`](LICENSE).
+[PolyForm Shield 1.0.0](LICENSE) — Copyright 2026 koooyooo.
 
-This is **source-available / non-commercial**, not OSI open source.
+You may use, change, and share this skill for **any purpose, including at work and in companies**. What you may not do is provide a product that **competes** with this skill, or with a product the author provides using it (for example, selling a copy of it or hosting it as a paid service). See [LICENSE](LICENSE) for the exact terms.
 
-**Intent (see also the non-binding notes in `LICENSE`):**
+This is source-available, not OSI open source. The same license covers the [Angel & Devil Obsidian plugin](https://github.com/koooyooo/angel-and-devil-obsidian), which uses the persona definitions in `skills/angel-and-devil-note/references/`.
 
-- **Allowed:** personal use at work when the skill is incidental to your own tasks (e.g. reviewing your own notes while employed).
-- **Not allowed:** use where this project (or a substantially similar derivative) is a primary product, paid feature, commercial service, or otherwise central to generating revenue.
-- **Unsure?** Ask the copyright holder for written permission or a separate commercial license.
+Versions published before this change were under PolyForm Noncommercial 1.0.0; copies you already received keep that license.

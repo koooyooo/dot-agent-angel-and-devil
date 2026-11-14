@@ -10,7 +10,7 @@ AI コーディングエージェント向けのリポジトリガイドです�
 - 口調・役割の正本は `references/Angel.md` / `references/Devil.md`
 - TTS は任意で、`scripts/speak.py`（Gemini TTS）が担当
 
-ライセンスは [PolyForm Noncommercial 1.0.0](LICENSE)（ソース公開・非商用）。商用製品の中核としての利用は想定しない。
+ライセンスは [PolyForm Shield 1.0.0](LICENSE)（ソース公開。仕事での利用も可、競合する製品の提供は不可）。Obsidian プラグインと同じ。OSI オープンソースと書かない。
 
 ## Project structure
 
